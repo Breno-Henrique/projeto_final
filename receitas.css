@@ -1,0 +1,447 @@
+body {
+  background-color: rgb(209, 211, 211);
+  margin: 0;
+  padding: 0;
+}
+
+.barra {
+  background: linear-gradient(#323c48);
+  width: 100%;
+  height: 125px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+h1 {
+  font-size: 28px;
+  color: #fada47;
+  margin-bottom: 6rem;
+}
+
+.subtitulos {
+  font-size: 18px;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 20px;
+  max-width: 100%;
+}
+
+.subtitulos ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.subtitulos li a {
+  text-decoration: none;
+  color: #fada47;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.subtitulos li a:hover {
+  color: rgb(221, 204, 204);
+}
+
+header img {
+  height: 120px;
+}
+
+
+h3 {
+  font-size: 20px;
+  text-align: center;
+  margin-top: 3rem;
+  color: #333;
+  margin-bottom: 3rem;
+}
+
+main {
+  margin-top: 3rem;
+}
+
+.carrosel {
+  margin-top: 5rem;
+}
+
+.receitas {
+  margin-top: 6rem;
+}
+
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 2rem; 
+}
+
+.col {
+  flex: 0 1 300px; 
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 280px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  z-index: 2;
+}
+
+
+.carousel-control-prev {
+  left: 20px;
+}
+
+.carousel-control-next {
+  right: 20px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 20px;
+  height: 20px;
+  filter: invert(1);
+}
+
+
+
+
+.botao {
+  margin-top: 3rem;
+  background-color: #323c48;
+  color: #fada47;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.botao:hover {
+  background-color: #465263;
+  transform: scale(1.08);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+
+
+
+
+
+footer {
+  margin-top: 8rem;
+  background-color: #465263;
+  color: #ffffff;
+  padding: 25px 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-about {
+  flex: 1;
+
+  min-width: 250px;
+}
+
+.footer-about h3 {
+  color: #fada47;
+  margin-bottom: 5px;
+  margin-right: 25rem;
+}
+
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 300px;
+}
+
+.footer-nav {
+  flex: 1;
+  text-align: center;
+  min-width: 200px;
+}
+
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #cab5b0;
+}
+
+.footer-social {
+  flex: 1;
+  text-align: right;
+  min-width: 200px;
+}
+
+.footer-social a img {
+  width: 26px;
+  height: 26px;
+  margin-left: 10px;
+
+  transition: transform 0.3s;
+}
+
+.footer-social a:hover img {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #ddd;
+  margin-top: 15px;
+  padding-top: 10px;
+  font-size: 13px;
+}
+
+
+
+
+
+
+@media screen and (max-width: 768px) {
+  .barra {
+    height: 250px;
+    
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .receitas {
+    font-size: 30px;
+    margin-top: 25px;
+    
+    
+  }
+
+  header img {
+    height: 90px;
+    margin-top: -33px;
+  }
+
+  .subtitulos {
+    margin-top: -10px;
+    font-size: 18px;
+    justify-content: center;
+  }
+
+  h3 {
+    font-size: 16px;
+    margin: 2rem 1rem;
+  }
+
+  main {
+    margin-top: 14rem;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 35px;
+    height: 35px;
+    left: 10px;
+    right: 10px;
+  }
+
+  .col {
+    flex: 0 1 45%; 
+  }
+}
+
+
+@media screen and (max-width: 490px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  h3 {
+    font-size: 13px;
+  }
+
+  header img {
+    height: 70px;
+  }
+
+  .subtitulos {
+    font-size: 16px;
+    gap: 10px;
+  }
+
+  main {
+    margin-top: 12rem;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 30px;
+    height: 30px;
+    left: 8px;
+    right: 8px;
+  }
+
+  .col {
+    flex: 0 1 90%; 
+  }
+}
+
+
+@media screen and (max-width: 480px) {
+  .barra {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+    margin-top: 10px;
+  }
+
+  .subtitulos {
+    font-size: 14px;
+    margin-top: 10px;
+    gap: 8px;
+  }
+
+  header img {
+    height: 60px;
+  }
+
+  h3 {
+    font-size: 11px;
+    margin-top: 1rem;
+  }
+
+  main {
+    margin-top: 10rem;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 28px;
+    height: 28px;
+    left: 6px;
+    right: 6px;
+  }
+
+  .col {
+    flex: 0 1 100%; 
+  }
+
+  .card-text{
+    font-size: 12px;
+  }
+}
+
+
+
+ 
+
+/*ANIMAÇÃO DE ENTRADA SUAVE DOS CARDS  */
+@keyframes aparecerSuave {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  opacity: 0;
+  animation: aparecerSuave 0.8s ease forwards;
+}
+
+/* Efeito com pequeno atraso progressivo para dar ritmo natural */
+.card:nth-of-type(1) { animation-delay: 0.2s; }
+.card:nth-of-type(2) { animation-delay: 0.4s; }
+.card:nth-of-type(3) { animation-delay: 0.6s; }
+.card:nth-of-type(4) { animation-delay: 0.8s; }
+.card:nth-of-type(5) { animation-delay: 1s; }
+.card:nth-of-type(6) { animation-delay: 1.2s; }
+.card:nth-of-type(7) { animation-delay: 1.4s; }
+.card:nth-of-type(8) { animation-delay: 1.6s; }
+
+
+
+
+.card {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: aparecerSuave 1s ease both;
+  animation-timeline: view(); /* ativa ao rolar */
+  animation-range: entry 0% cover 40%; /* controla o momento */
+}
+
+@keyframes aparecerSuave {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
